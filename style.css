@@ -1,0 +1,41 @@
+@import "./style/nav.css";
+
+header {
+    color: rgb(4, 6, 76);
+    background-color: rgb(225, 234, 247);
+}
+
+body {
+    background-color: rgb(245, 245, 247);
+}
+
+.important-section {
+    border: 1px dashed rgb(15, 3, 106);
+}
+
+section {
+    background-color: rgb(203, 224, 245);
+}
+
+.v-center {
+    display: flex;
+    align-items: center;
+}
+
+
+
+a {
+    text-decoration: none;
+}
+
+
+.ausruestung-liste > li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.ausruestung-liste > li > img {
+    width: 200px;
+}

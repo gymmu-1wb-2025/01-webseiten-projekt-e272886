@@ -1,0 +1,24 @@
+.page-layout-grid{
+    display: grid;
+    grid-template-areas: none
+    "header"
+    "main aside"
+    "footer footer";
+  grid-template-columns: 1fr 300px;
+  grid-template-rows: auto1fr auto;
+  height: 100dvh;
+
+  &>header{
+    grid-area: header;
+  }
+  &>aside{
+    grid-area: aside;
+  }
+
+  &>main {
+    grid-area: main;
+  }
+  &>footer {
+    grid-area: footer;
+  }
+}

@@ -1,0 +1,13 @@
+.img-stack {
+    display: grid;
+    grid-template-areas: "stack";
+}
+
+.img-stack > .content {
+    grid-area: stack;
+}
+
+.img-stack > img {
+    grid-area: stack;
+    z-index: -1;
+}
